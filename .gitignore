@@ -1,0 +1,8 @@
+.env
+node_modules/
+package-lock.json
+payload_sample.json
+output.csv
+*.log
+dev-mysql-data/
+.zsh_history

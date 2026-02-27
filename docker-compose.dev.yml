@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  mysql-dev:
+    image: mysql:8.0
+    container_name: ottepolo-zoho-mysql-dev
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: zoho_fsm
+      MYSQL_USER: zoho
+      MYSQL_PASSWORD: zoho
+    ports:
+      - "3307:3306"
+    volumes:
+      - ./dev-mysql-data:/var/lib/mysql
